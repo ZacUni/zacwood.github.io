@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zac Wood — AI Delivery</title>
+<meta name="description" content="Zac Wood takes agentic AI from demo to production inside real business operations. Sydney, Australia.">
+<meta property="og:title" content="Zac Wood — AI Delivery">
+<meta property="og:description" content="Agentic AI from demo to production. Case studies: a 3-day manual process cut to 20 minutes; a self-hosted agent stack; delivery on a nine-figure Defence program.">
+<meta property="og:type" content="website">
+<style>
+  :root {
+    --ink: #1c1c1a;
+    --muted: #6b6a66;
+    --accent: #23515f;
+    --rule: #e5e3dd;
+    --bg: #faf9f6;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.65;
+    font-size: 17px;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 64px 24px 80px; }
+  header h1 { font-size: 34px; font-weight: 700; letter-spacing: -0.01em; }
+  header .tagline { font-size: 20px; color: var(--ink); margin-top: 10px; line-height: 1.5; }
+  header .meta {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 14px; color: var(--muted); margin-top: 18px;
+  }
+  header .meta a { color: var(--accent); text-decoration: none; }
+  header .meta a:hover { text-decoration: underline; }
+  .rule { border: none; border-top: 1px solid var(--rule); margin: 44px 0; }
+  h2 {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 13px; font-weight: 600; text-transform: uppercase;
+    letter-spacing: 0.12em; color: var(--accent); margin-bottom: 14px;
+  }
+  h3 { font-size: 22px; margin-bottom: 12px; letter-spacing: -0.01em; }
+  p { margin-bottom: 14px; }
+  .kicker { color: var(--muted); font-style: italic; }
+  .result {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: #fff; border: 1px solid var(--rule); border-left: 3px solid var(--accent);
+    border-radius: 6px; padding: 14px 18px; margin: 18px 0; font-size: 15px;
+  }
+  .result strong { font-size: 17px; }
+  ul { margin: 0 0 14px 22px; }
+  li { margin-bottom: 8px; }
+  .cta {
+    background: #fff; border: 1px solid var(--rule); border-radius: 10px;
+    padding: 24px 28px; margin-top: 8px;
+  }
+  .cta p { margin-bottom: 8px; }
+  .cta a { color: var(--accent); }
+  footer {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 13px; color: var(--muted); margin-top: 48px;
+  }
+  @media (max-width: 480px) {
+    .wrap { padding: 40px 18px 60px; }
+    header h1 { font-size: 28px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>Zac Wood</h1>
+    <p class="tagline">I take agentic AI from demo to production inside real business operations.</p>
+    <p class="meta">
+      Sydney, Australia &nbsp;·&nbsp;
+      <a href="https://www.linkedin.com/in/zac-wood-ai">LinkedIn</a> &nbsp;·&nbsp;
+      <a href="mailto:zeej.wood@gmail.com">zeej.wood@gmail.com</a>
+    </p>
+  </header>
+
+  <hr class="rule">
+
+  <section>
+    <h2>Case study</h2>
+    <h3>Three days to twenty minutes</h3>
+    <p class="kicker">Agentic document processing for an IoT and data-management business serving ~50 clients.</p>
+    <p>An engineering team was ingesting variable-format client documents by hand in Excel. Each inbound document took up to three days of engineer time, and the process lived in one person's head, a single point of failure on an operation spanning 42 clients and more than 500,000 records.</p>
+    <p>I ran the discovery with the team that owned the pain, scoped the pilot, and built an agentic pipeline on Claude Code and Claude Skills: structured tool calling, context management, and a folder architecture that classifies, extracts, and standardises documents into the production data layer. Then the unglamorous part that separates a demo from a system people trust: validating edge cases with the engineers who run it, documenting the workflow, and writing the specification the software team is now using to scale it.</p>
+    <div class="result"><strong>First production run: 20 minutes.</strong><br>A ~98% reduction in handling time, the single-person dependency removed, and a documented process the team runs without me.</div>
+    <!-- TODO: embed 2-minute demo recording here when ready -->
+  </section>
+
+  <hr class="rule">
+
+  <section>
+    <h2>Case study</h2>
+    <h3>A self-hosted agent stack, run daily</h3>
+    <p class="kicker">Personal infrastructure, built to understand deployment patterns at advising depth.</p>
+    <p>On a homelab server I deployed and configured an open-source hybrid LLM gateway routing between a local model (via Ollama) and the Claude API (via the Anthropic SDK). On top of it I built an AI operations assistant used daily for a family agricultural operation: a Telegram interface, a multi-tier memory architecture, and modular system prompts.</p>
+    <p>The interesting decisions are the governance ones. What routes to the cloud and what stays local is decided by task sensitivity and data-residency rules, the same trust decisions any enterprise faces when it adopts AI. I built this to understand those trade-offs at a depth where I can advise on them credibly.</p>
+  </section>
+
+  <hr class="rule">
+
+  <section>
+    <h2>Case study</h2>
+    <h3>Delivery at scale, before AI</h3>
+    <p class="kicker">Nine-figure Defence infrastructure program, KPMG Government Cyber.</p>
+    <p>Seven engineering streams, 100+ staff, eight stakeholder groups, five federal parties, and no single person who could see how a request became a delivered item. Procurement had already added a twelve-month delay to an eighteen-month program.</p>
+    <p>I mapped the end-to-end flow for the first time on the program, became the intermediary that kept it moving, and built the forward-visibility mechanisms leadership planned against, all within fixed federal approval pathways.</p>
+    <div class="result"><strong>Cycle times: 9–12 months down to 1.5–3.</strong><br>Over $100M in procurement enabled; engineering teams could plan against reliable timelines for the first time.</div>
+  </section>
+
+  <hr class="rule">
+
+  <section>
+    <h2>Now</h2>
+    <p>Systems Integration Lead at an IoT and data-management business, systematising a 42-client livestock-data operation into repeatable agent-assisted processes. Before that: requirements engineering at BAE Systems on mission-critical Defence systems, and three years running my own technology consultancy across five concurrent engagements, including growing a $40K government contract to $100K.</p>
+    <p>BEng Mechatronics and BSc Computer Science, Curtin University. MBA, Edith Cowan University (2026).</p>
+  </section>
+
+  <section class="cta">
+    <p><strong>If your team has a process that costs days and should cost minutes, I'm easy to talk to.</strong></p>
+    <p><a href="mailto:zeej.wood@gmail.com">zeej.wood@gmail.com</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/zac-wood-ai">linkedin.com/in/zac-wood-ai</a></p>
+  </section>
+
+  <footer>© 2026 Zac Wood · Sydney, Australia</footer>
+
+</div>
+</body>
+</html>
